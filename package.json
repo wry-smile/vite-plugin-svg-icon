@@ -1,8 +1,11 @@
 {
   "name": "vite-plugin-svg-icon",
   "version": "1.2.0",
-  "description": "",
   "private": true,
+  "description": "",
+  "author": "",
+  "license": "MIT",
+  "keywords": [],
   "main": "index.js",
   "scripts": {
     "dev": "pnpm dev:plugin",
@@ -11,14 +14,11 @@
     "build": "cd ./packages/plugin && pnpm build",
     "release": "cd ./packages/plugin && pnpm release"
   },
-  "keywords": [],
-  "author": "",
-  "license": "MIT",
   "devDependencies": {
-    "@antfu/eslint-config": "^4.10.2",
-    "@wry-smile/release-kit": "^1.1.0",
-    "eslint": "^9.22.0",
-    "eslint-plugin-format": "^1.0.1",
-    "vite": "^6.2.2"
+    "@antfu/eslint-config": "catalog:",
+    "@wry-smile/release-kit": "catalog:",
+    "eslint": "catalog:",
+    "eslint-plugin-format": "catalog:",
+    "vite": "catalog:"
   }
 }

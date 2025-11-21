@@ -23,11 +23,11 @@
     "release": "pnpm build && releaseKit && pnpm publish --access=public"
   },
   "dependencies": {
-    "@iconify/utils": "^2.3.0",
-    "@wry-smile/utils": "^1.1.2",
-    "chalk": "^5.4.1",
-    "fast-glob": "^3.3.3",
-    "svgo": "^3.3.2"
+    "@iconify/utils": "catalog:",
+    "@wry-smile/utils": "catalog:",
+    "chalk": "catalog:",
+    "fast-glob": "catalog:",
+    "svgo": "catalog:"
   },
   "devDependencies": {
     "@types/node": "catalog:",
